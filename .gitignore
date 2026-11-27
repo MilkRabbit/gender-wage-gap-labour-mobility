@@ -1,0 +1,12 @@
+/*
+!/.gitignore
+!/README.md
+!/1.1.Data merge.do
+!/1.2.data_preprocess.do
+!/2.Descriptive statistics.do
+!/3.Baseline regression.do
+!/4.Endogeneity tests.do
+!/5.Robustness checks.do
+!/5.Figure 1.py
+!/5.permutation draws.csv
+!/6.Mechanism analysis.do
